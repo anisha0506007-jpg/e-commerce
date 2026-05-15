@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: #f4f7ff;
+    
+}
+
+
+.Free{
+    width: 100%;
+    padding: 12px 80px;
+    background: linear-gradient(to right,#4f46e5,#7c3aed);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-weight: 500;
+    position:fixed; 
+   
+}
+/* .sum{
+    position:fixed
+} */
+
+
+.Free .icon{
+    font-size: 22px;
+}
+
+
+.main-container{
+    width: 100%;
+    background: #fff;
+    padding: 20px 80px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.main-container .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img{
+    width: 150px;
+    margin-top:10px ;
+}
+
+
+.search-box{
+    display: flex;
+    align-items: center;
+    width: 500px;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #7c3aed;
+}
+
+.search-box input{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button{
+    padding: 14px 24px;
+    border: none;
+    background: #7c3aed;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover{
+    background: #5b21b6;
+}
+
+
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.account{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user_icon{
+    font-size: 32px;
+    color: #7c3aed;
+}
+
+.second-icon{
+    display: flex;
+    gap: 18px;
+}
+
+.second-icon .link{
+    font-size: 28px;
+    color: #222;
+    transition: 0.3s;
+}
+
+.second-icon .link:hover{
+    color: #7c3aed;
+}
+
+
+.header{
+    width: 100%;
+    background: #fff;
+    padding: 18px 80px;
+    margin-top: 2px;
+}
+
+.header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav ul{
+    display: flex;
+    gap: 40px;
+}
+
+.nav ul li{
+    list-style: none;
+}
+
+.nav ul li .link{
+    text-decoration: none;
+    color: #222;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav ul li .link:hover{
+    color: #7c3aed;
+}
+
+.auth{
+    display: flex;
+    gap: 15px;
+}
+
+.auth button{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background: #7c3aed;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth button:hover{
+    background: #5b21b6;
+    transform: scale(1.1);
+}

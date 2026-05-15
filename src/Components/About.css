@@ -1,0 +1,271 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.aboutPage {
+  width: 100%;
+  min-height: 100vh;
+  background: #f8f3fc;
+  padding: 40px 80px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.aboutHero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #f8efff, #f6e9ff);
+  border-radius: 20px;
+  padding: 50px;
+  margin-bottom: 30px;
+}
+
+.aboutLeft {
+  width: 50%;
+}
+
+.breadcrumb {
+  color: gray;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.aboutLeft h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.aboutLeft h1 span {
+  color: #a020f0;
+}
+
+.aboutLeft p {
+  color: #555;
+  line-height: 28px;
+}
+
+.aboutRight {
+  width: 45%;
+  display: flex;
+  justify-content: center;
+}
+
+.aboutRight img {
+  width: 100%;
+  max-width: 450px;
+}
+
+
+.statsSection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.statCard {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.statIcon {
+  font-size: 35px;
+  color: #a020f0;
+  margin-bottom: 10px;
+}
+
+.statCard h2 {
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.statCard p {
+  color: gray;
+}
+
+
+.middleSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.storyBox,
+.chooseBox,
+.teamBox {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.storyBox h2,
+.chooseBox h2,
+.teamBox h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.storyBox p {
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 28px;
+}
+
+.storyBox button {
+  padding: 12px 25px;
+  border: none;
+  background: #a020f0;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+
+.chooseItem {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.chooseIcon {
+  color: #a020f0;
+  font-size: 28px;
+}
+
+.chooseItem h4 {
+  margin-bottom: 5px;
+}
+
+.chooseItem p {
+  color: gray;
+  font-size: 14px;
+}
+
+
+
+.teamCards {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.teamCard {
+  flex: 1;
+  background: #faf7ff;
+  padding: 18px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.teamCard:hover {
+  transform: translateY(-6px);
+}
+
+.teamCard img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 12px;
+}
+
+.teamCard h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.teamCard p {
+  color: gray;
+  font-size: 14px;
+}
+
+
+.bottomFeatures {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.feature {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.featureIcon {
+  font-size: 30px;
+  color: #a020f0;
+}
+
+.feature h4 {
+  margin-bottom: 5px;
+}
+
+.feature p {
+  color: gray;
+  font-size: 14px;
+}
+
+
+@media (max-width: 1000px) {
+  .aboutHero {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .aboutLeft,
+  .aboutRight {
+    width: 100%;
+  }
+
+  .statsSection {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .middleSection {
+    grid-template-columns: 1fr;
+  }
+
+  .bottomFeatures {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .aboutPage {
+    padding: 20px;
+  }
+
+  .aboutLeft h1 {
+    font-size: 35px;
+  }
+
+  .statsSection,
+  .bottomFeatures {
+    grid-template-columns: 1fr;
+  }
+
+  .teamCards {
+    flex-direction: column;
+  }
+}
